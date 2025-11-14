@@ -1,0 +1,502 @@
+:root {
+  --primary-color: #504007;
+  --secondary-color: #79592a;
+  --background-color: #faf7ee;
+  --text-color: #504007;
+  --btn-text-color: #443000;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: var(--background-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+}
+nav.navbar, .footer {
+  background: var(--primary-color) !important;
+  color: var(--secondary-color);
+}
+.navbar-brand, .navbar-nav .nav-link {
+  color: var(--secondary-color) !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+.navbar-nav .nav-link.active {
+  text-decoration: underline;
+}
+.footer {
+  text-align: center;
+  padding: 1rem;
+}
+
+
+
+.btn-home-shop {
+  background: var(--secondary-color) !important;
+  color: var(--btn-text-color) !important;
+  padding: 0.6em 1.8em;
+  border-radius: 28px;
+  font-weight: bold;
+  box-shadow: 0 2px 12px rgba(90,60,10,0.13);
+  border: none;
+  letter-spacing: .7px;
+  transition: background 0.2s, color 0.2s;
+  margin-top: 10px;
+  font-size: 1.08rem;
+}
+.btn-home-shop:hover, .btn-home-shop:focus {
+  background: #fff2be !important;
+  color: var(--text-color) !important;
+}
+
+/* Страница Home */
+
+.home-hero {
+  background: url("background.png") center center / cover no-repeat;
+  min-height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.home-info-box {
+  background: rgba(255, 245, 205, 0.87);
+  border-radius: 23px;
+  box-shadow: 0 8px 32px rgba(112,90,50,0.13);
+  padding: 46px 32px 36px 32px;
+  max-width: 540px;
+  text-align: center;
+}
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  color: var(--secondary-color);
+  font-weight: 700;
+  font-size: 2.4rem;
+  line-height: 1.18;
+  letter-spacing: 1px;
+}
+.hero-desc, .home-features li {
+  color: #745827;
+  font-size: 1.12rem;
+}
+.home-features li {
+  margin-bottom: 7px;
+}
+
+/* Страница Products */
+
+.products-row {
+  margin-bottom: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  display: flex;
+  gap: 32px;
+}
+.product-card {
+  background: #fff4dd;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px rgba(80,65,15,0.14);
+  min-width: 150px;
+  max-width: 180px;
+  height: 270px;
+  padding: 18px 14px 16px 14px;
+  text-align: center;
+  transition: box-shadow 0.18s, border 0.15s, transform 0.18s;
+  cursor: pointer;
+  border: 2.5px solid transparent;
+  display: flex;
+  flex-direction: column;
+}
+.product-card.selected {
+  border-color: transparent;
+  box-shadow: 0 6px 26px rgba(80,65,15,0.09);
+  transform: scale(1.08) translateY(-5px);
+  z-index: 2;
+}
+.product-card img {
+  border-radius: 14px;
+  width: 100px;
+  height: auto;
+  margin-bottom: 13px;
+  align-self: center;
+}
+.product-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.23rem;
+  color: var(--text-color);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.product-price {
+  color: #ae8d3a;
+  font-weight: bold;
+  font-size: 1.12rem;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+/* Страница About и отзывы */
+
+.about-section, .about-contacts, .reviews-section, .feedback-section {
+  background: #fff4dd;
+  border-radius: 20px;
+  box-shadow: 0 2px 18px rgba(80,65,15,0.09);
+  padding: 30px 16px;
+  margin-bottom: 32px;
+}
+.about-desc {
+  font-size: 1.13rem;
+  color: var(--text-color);
+}
+
+.contact-btn-square {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background: #fff;
+  color: var(--text-color);
+  border-radius: 22px;
+  font-weight: 600;
+  font-size: 1.15rem;
+  border: 2px solid #eee3c0;
+  text-decoration: none;
+  box-shadow: 0 2px 14px rgba(120,100,30,0.09);
+  margin: 6px;
+  transition: background 0.18s, color 0.18s, box-shadow 0.18s, border 0.16s;
+}
+.contact-btn-square:hover, .contact-btn-square:focus {
+  background: var(--secondary-color);
+  color: #453403;
+  border: 2px solid var(--secondary-color);
+  box-shadow: 0 8px 22px rgba(120,100,30,0.14);
+}
+.contact-btn-square img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  border-radius: 14px;
+  pointer-events: none;
+}
+
+.review-card {
+  background: #fcf7e8;
+  border-radius: 14px;
+  padding: 18px 18px;
+  box-shadow: 0 2px 10px rgba(110,91,29,0.06);
+  margin-bottom: 10px;
+  min-width: 220px;
+  max-width: 340px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.review-author {
+  font-weight: 500;
+  color: var(--text-color);
+  margin-bottom: 3px;
+}
+.review-stars {
+  color: #d1ae57;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+.review-text {
+  color: #645526;
+  font-size: 1.01rem;
+}
+
+.feedback-section .form-label {
+  font-weight: 500;
+  color: var(--text-color);
+}
+.feedback-section .form-control,
+.feedback-section .form-select {
+  background: #fcf7e8;
+}
+
+/* Кнопка scroll-to-top */
+
+#scrollTopBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 25px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+#scrollTopBtn:hover {
+  background-color: #684c18;
+}
+
+/* Адаптивность */
+
+@media (max-width: 768px) {
+  nav.navbar {
+    flex-direction: column;
+    padding: 0.5rem 1rem;
+  }
+  .navbar-nav {
+    text-align: center;
+  }
+  .navbar-nav .nav-link {
+    padding: 0.5rem 0;
+  }
+  .products-row {
+    justify-content: center;
+  }
+  .contact-btn-square {
+    width: 70px;
+    height: 70px;
+  }
+  .contact-btn-square img {
+    width: 36px;
+    height: 36px;
+  }
+}
+.is-invalid {
+  border-color: #dc3545 !important;
+  background-color: #f8d7da !important;
+  box-shadow: 0 0 5px rgba(220,53,69,0.6);
+  outline: none !important;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+.product-table-section {
+   max-width: 900px;
+    margin: 0 auto;
+}
+
+.table-header {
+  font-family: 'Playfair Display', serif;
+  background: #504007;
+  color: #ffe08c;
+}
+
+.table {
+background: #fff4dd;
+border-radius: 15px;
+box-shadow: 0 4px 20px rgba(80,65,15,0.2);
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+ background-color: #fbf6e3;
+}
+
+.table-bordered {
+ border: 2px solid #504007;
+}
+
+.table th, .table td {
+ vertical-align: middle;
+ color: #504007;
+ font-weight: 500;
+}
+
+.table th {
+ font-size: 1.13rem;
+}
+
+.table td {
+font-size: 1.05rem;
+}
+
+.product-card {
+border-radius: 18px;
+box-shadow: 0 4px 18px rgba(80,65,15,0.14);
+min-width: 150px;
+max-width: 180px;
+height: 270px;
+padding: 18px 14px 16px 14px;
+text-align: center;
+transition: box-shadow 0.18s, border 0.15s, transform 0.18s;
+cursor: pointer;
+border: 2.5px solid transparent;
+display: flex;
+flex-direction: column;
+}
+
+.product-card.selected {
+border-color: transparent;
+box-shadow: 0 6px 26px rgba(80,65,15,0.09);
+transform: scale(1.08) translateY(-5px);
+z-index: 2;
+}
+
+.product-card img {
+border-radius: 14px;
+width: 100px;
+height: auto;
+margin-bottom: 13px;
+align-self: center;
+}
+
+.product-name {
+font-family: 'Playfair Display', serif;
+font-size: 1.23rem;
+color: #504007;
+font-weight: 600;
+margin-bottom: 4px;
+}
+
+.product-price {
+color: #ae8d3a;
+font-weight: bold;
+font-size: 1.12rem;
+letter-spacing: 1px;
+margin-bottom: 8px;
+text-align: center;
+}
+
+#productPanel {
+max-width: 520px;
+margin: 20px auto;
+padding: 20px;
+box-shadow: 0 6px 18px rgba(80,65,15,0.09);
+background: #fff4dd;
+border-radius: 18px;
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+#productPanel img {
+width: 160px;
+border-radius: 14px;
+}
+.product-table-section {
+max-width: 900px;
+margin: 0 auto;
+}
+.table-header {
+font-family: 'Playfair Display', serif;
+background: #504007;
+color: #ffe08c;
+}
+.table {
+background: #fff4dd;
+border-radius: 15px;
+box-shadow: 0 4px 20px rgba(80,65,15,0.2);
+}
+.table-striped > tbody > tr:nth-of-type(odd) {
+background-color: #fbf6e3;
+}
+.table-bordered {
+border: 2px solid #504007;
+}
+.table th,
+.table td {
+vertical-align: middle;
+color: #504007;
+font-weight: 500;
+}
+.table th {
+font-size: 1.13rem;
+}
+.table td {
+font-size: 1.05rem;
+}
+.product-card {
+background: #fff4dd;
+border-radius: 18px;
+box-shadow: 0 4px 18px rgba(80,65,15,0.14);
+min-width: 150px;
+max-width: 180px;
+height: 270px;
+padding: 18px 14px 16px 14px;
+text-align: center;
+transition: box-shadow 0.18s, border 0.15s, transform 0.18s;
+cursor: pointer;
+border: 2.5px solid transparent;
+display: flex;
+flex-direction: column;
+}
+.product-card.selected {
+border-color: transparent;
+box-shadow: 0 6px 26px rgba(80,65,15,0.09);
+transform: scale(1.08) translateY(-5px);
+z-index: 2;
+}
+.product-card img {
+border-radius: 14px;
+width: 100px;
+height: auto;
+margin-bottom: 13px;
+align-self: center;
+}
+.product-name {
+font-family: 'Playfair Display', serif;
+font-size: 1.23rem;
+color: #504007;
+font-weight: 600;
+margin-bottom: 4px;
+}
+.product-price {
+color: #ae8d3a;
+font-weight: bold;
+font-size: 1.12rem;
+letter-spacing: 1px;
+margin-bottom: 8px;
+text-align: center;
+}
+#productPanel {
+max-width: 520px;
+margin: 20px auto;
+padding: 20px;
+box-shadow: 0 6px 18px rgba(80,65,15,0.09);
+background: #fff4dd;
+border-radius: 18px;
+display: flex;
+align-items: center;
+gap: 20px;
+}
+#productPanel img {
+width: 160px;
+border-radius: 14px;
+}
+.btn-delete-cart {
+background: #dd3b3b;
+color: white;
+border: none;
+padding: 6px 14px;
+border-radius: 12px;
+font-weight: 600;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+.btn-delete-cart:hover,
+.btn-delete-cart:focus {
+background: #b33131;
+outline: none;
+}
+#passwordStrength {
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+.strength-weak {
+  color: #dc3545; /* Bootstrap danger */
+}
+
+.strength-medium {
+  color: #ffc107; /* Bootstrap warning */
+}
+
+.strength-strong {
+  color: #28a745; /* Bootstrap success */
+}
+#productTableBody tr:nth-child(odd) {
+  background-color: #fbf6e3; /* Светлый фон для нечётных строк */
+}
+#productTableBody tr:nth-child(even) {
+  background-color: #fff4dd; /* Светлый желтоватый фон для чётных строк */
+}
+
